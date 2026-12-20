@@ -1,0 +1,2 @@
+=== Muvaffaqiyatli holatlar ===================================
+POST /buyurtmalar (yangi)                     -> 201  (201 kutilgan)

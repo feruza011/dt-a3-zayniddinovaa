@@ -1,0 +1,9 @@
+Kalit: k5-1797728690228492400
+  1-so ªrov -> HTTP 201, id=ó
+  2-so ªrov -> HTTP 200, id=ó
+  3-so ªrov -> HTTP 200, id=ó
+  4-so ªrov -> HTTP 200, id=ó
+  5-so ªrov -> HTTP 200, id=ó
+
+Bazadagi yozuvlar: avval=5, keyin=6, yangi yozuv=1
+Kutilgan natija: 5 ta so ªrov, 1 ta yozuv.
